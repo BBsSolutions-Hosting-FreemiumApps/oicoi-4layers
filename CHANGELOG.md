@@ -23,3 +23,19 @@ Alle structurele, visuele en tekstuele wijzigingen worden eerst in `basis-0/` do
 - [x] Variant A (Edge / Node-renderer) — documentatie-sync (klantkopie-start; geen bronwijziging)
 - [x] Variant B (WordPress/CrocoBuilder) — documentatie-sync (klantkopie-start; geen bronwijziging)
 - [x] Variant C (Next.js / App) — documentatie-sync (klantkopie-start; geen bronwijziging)
+
+## [2026-11-29] - Fase 2: OiCoi-palet en OiCoi-content in Basis 0
+### auteur
+- Vibe (regisseur-agent), in opdracht van Ben TurnOK (projecteigenaar).
+### reden
+- Fase 2 van de klantkopie: het OiCoi-ontwerp (donker studio-palet uit de Astro-one-pager in 1evibecodemistral-bewerkt-astro-html) en de OiCoi-content in Basis 0 brengen; alleen bestaande sectietypes.
+### Gewijzigd
+- `basis-0/tokens/tokens.json`: kleurgroep vervangen door het OiCoi-palet (bg/ink #090b0e, surface/panel #151a21, text/paper #f3eee4, textMuted #8d887c, primary/brass #c9a36a met donkere contrasttekst #090b0e, border #2c323b); radius-lg → 22px en containerMax → 1180px (OiCoi-paneelradius en -breedte); shadow- en z-waarden naar het donkere thema. `tokens.css` geregenereerd met de generator (enige bron = tokens.json; drift-check lokaal groen).
+- `basis-0/content/pages.json`: OiCoi-content op alle vijf pagina's met alleen de bestaande sectietypes (hero, highlights, page-header, contact-block) — teksten letterlijk overgenomen uit de Astro-one-pager; cta's "Start een project" (/contact) en "Bekijk diensten" (/diensten); titel home "OiCoi — Hosting & webdesign studio".
+- Bewust niet overgenomen (geen sectietype voor, geen uitvinding): Google Fonts via CDN (standaard = system-ui-stack; zelf gehoste woff2 alleen op expliciete vraag), ticker/noise/drawer/modals, prijsblokken (pakketten) en het contact-e-mailadres (zit niet in het sectieschema). Die vallen onder de custom HTML-blok-regel bij Variant B, of een aparte schema-uitbreiding in een eigen ronde.
+### Governance-check
+- Geen live-wissel: `live_variant: none` ongewijzigd; geen DNS-mutatie. Basis 0-bronwijziging; de renderer van Variant A leest tokens/pages rechtstreeks (geen codewijziging nodig).
+### Sync-status naar varianten
+- [x] Variant A (Edge / Node-renderer) — bronwijziging; theme.css blijft op de gedeelde tokens draaien (geen codewijziging nodig)
+- [ ] Variant B (WordPress/CrocoBuilder) — n.v.t. in deze fase; conversie via de Novamira-workflow volgt pas bij een staging-opdracht
+- [ ] Variant C (Next.js / App) — n.v.t. (STANDBY)
