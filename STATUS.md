@@ -16,7 +16,7 @@ last_switch:                           # verplicht in te vullen bij elke live-wi
 variants:
   a:
     status: standby                    # standby | live
-    preview_url: "https://a.oicoi.example"
+    preview_url: "https://oicoi-4layers.pages.dev"
     basis0_commit: "1456511b1985e0aebf3697da9ea5fdfbaf7e509d"  # Fase 2 gemerged (PR #4, squash 1456511b1985e0aebf3697da9ea5fdfbaf7e509d) — OiCoi-palet + OiCoi-content in Basis 0
     deploy_commit: "n.v.t. (nog niet gedeployd)" # staging-URL vastgelegd; deploy_commit volgt in de statuscommit na de staging-deploy
     test_status: "pass 2026-11-28 — node --test, 71 tests (Ronde 15, PR vibe/ronde-15-middel-fixes; daarvoor 39 tests, Ronde 14, PR vibe/ronde-14-hoog-fixes; daarvoor 29 tests, Ronde 13, PR vibe/ronde-13-hoog-fixes; daarvoor 19 tests, Ronde 5, commit 91eb1cc)"  # staging-preview n.v.t. in de template
@@ -42,7 +42,7 @@ De YAML-frontmatter bovenaan is de **machine-leesbare bron** van de status; de t
 
 - **Live domein (bestemming voor de LIVE-variant):** `https://www.oicoi.example` (DNS-neutrale placeholder — in te vullen in de klantkopie)
 - **Actieve LIVE-variant:** geen (klantkopie-start) — kies A, B of C bij de eerste livegang
-- **Laatste sync met Basis 0:** Variant A synchroon t/m `cfbdd83` (Ronde 5, tests `pass 2026-11-28` — zie frontmatter); B en C: n.v.t. (klantkopie-start)
+- **Laatste sync met Basis 0:** Variant A synchroon t/m `1456511` (Fase 2, PR #4; CI `pass 2026-11-29` — zie frontmatter); B en C: n.v.t.
 
 | Laag | Stack | Status | URL / Locatie |
 | :--- | :--- | :--- | :--- |
