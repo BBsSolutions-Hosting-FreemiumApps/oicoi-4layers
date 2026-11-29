@@ -16,6 +16,7 @@ Alle structurele, visuele en tekstuele wijzigingen worden eerst in `basis-0/` do
 - Volledige kopie van `agency-starter-4layers` main d94cc443607078f7c09cbf85f8487b4dcc3aaac8 (alle bestanden, tree-pariteit).
 - Placeholderinvulling: klantnaam `OiCoi`, DNS-neutraal live-domein `www.oicoi.example`, org/repo-URL's naar `BBsSolutions-Hosting-FreemiumApps/oicoi-4layers`, CODEOWNERS-comment op klantkopie-stand, README-sectie "Zo start je een klantkopie" vervangen door "Herkomst".
 - `STATUS.md` en `CHANGELOG.md` gereset naar klantkopie-start (nul live-varianten; 1-Live-regel van kracht).
+- `variant-a-edge/src/guard.mjs`: klantkopie-fix uit de proef (BSsS-proef-final-4) doorgevoerd — een interne veldwaarde die als substring in een publieke whitelist-waarde voorkomt is géén lek (voorkomt false positive op de klantnaam in paginatitels). Open: terugvoeren naar de template-repo in een aparte ronde.
 ### Governance-check
 - Geen live-wissel: `live_variant: none` ongewijzigd; geen DNS-mutatie. Basis 0 inhoudelijk ongewijzigd t.o.v. de template behalve `meta.brandName`/`meta.domain` en documentatie-URL's.
 ### Sync-status naar varianten

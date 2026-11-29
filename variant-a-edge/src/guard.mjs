@@ -63,7 +63,8 @@ export function assertNoInternalLeak(output, source, { allowValues = [] } = {}) 
   const PLACEHOLDER = /^\[[^\]]+\]$/;
   for (const key of internalTopLevelKeys(source)) {
     for (const value of collectStringValues(source[key])) {
-      if (value.length < 4 || PLACEHOLDER.test(value) || publicValues.has(value) || allowed.has(value)) continue;
+      const isSubstringOfPublicValue = (v) => publicValuesArr.some((pv) => typeof pv === 'string' && pv.includes(v));
+      if (value.length < 4 || PLACEHOLDER.test(value) || publicValues.has(value) || isSubstringOfPublicValue(value) || allowed.has(value)) continue;
       if (matches(value)) problems.push(`interne veldwaarde uit "${key}" lekt los in de output`);
     }
   }
