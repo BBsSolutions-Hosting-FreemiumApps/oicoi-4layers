@@ -1,0 +1,20 @@
+# CODEOWNERS — verplichte review voor kritieke paden
+# Laatste matchende regel geldt. Zie AGENTS.md (sectie 4, Afdwinging).
+#
+# Klantkopie-stand: @BenjaminSmitBBsS (projecteigenaar) is owner,
+# zodat dit bestand geldig is en review-eisen afdwingt.
+/basis-0/                 @BenjaminSmitBBsS
+
+# Governance- en statusdocumenten (1-Live-regel, goedkeuringspad, log)
+/AGENTS.md                @BenjaminSmitBBsS
+/STATUS.md                @BenjaminSmitBBsS
+/CHANGELOG.md             @BenjaminSmitBBsS
+/README.md                @BenjaminSmitBBsS
+/MIGRATION.md             @BenjaminSmitBBsS
+
+# CI, workflows, PR-template en dit CODEOWNERS-bestand zelf
+/.github/                 @BenjaminSmitBBsS
+/scripts/                 @BenjaminSmitBBsS
+
+# GitHub Pages-documentatie (enige gepubliceerde map op de Pages-site)
+/docs/                    @BenjaminSmitBBsS
