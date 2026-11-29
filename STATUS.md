@@ -17,7 +17,7 @@ variants:
   a:
     status: standby                    # standby | live
     preview_url: "https://a.oicoi.example"
-    basis0_commit: "d94cc443607078f7c09cbf85f8487b4dcc3aaac8"  # klantkopie-start: overgenomen uit de template (agency-starter-4layers main d94cc443607078f7c09cbf85f8487b4dcc3aaac8)
+    basis0_commit: "1456511b1985e0aebf3697da9ea5fdfbaf7e509d"  # Fase 2 gemerged (PR #4, squash 1456511b1985e0aebf3697da9ea5fdfbaf7e509d) — OiCoi-palet + OiCoi-content in Basis 0
     deploy_commit: "n.v.t. (klantkopie-start)" # nog geen preview-deploy in de klantkopie — preview_url is een DNS-neutrale placeholder
     test_status: "pass 2026-11-28 — node --test, 71 tests (Ronde 15, PR vibe/ronde-15-middel-fixes; daarvoor 39 tests, Ronde 14, PR vibe/ronde-14-hoog-fixes; daarvoor 29 tests, Ronde 13, PR vibe/ronde-13-hoog-fixes; daarvoor 19 tests, Ronde 5, commit 91eb1cc)"  # staging-preview n.v.t. in de template
   b:
