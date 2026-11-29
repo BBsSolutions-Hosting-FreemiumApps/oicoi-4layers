@@ -18,7 +18,7 @@ variants:
     status: standby                    # standby | live
     preview_url: "https://a.oicoi.example"
     basis0_commit: "1456511b1985e0aebf3697da9ea5fdfbaf7e509d"  # Fase 2 gemerged (PR #4, squash 1456511b1985e0aebf3697da9ea5fdfbaf7e509d) — OiCoi-palet + OiCoi-content in Basis 0
-    deploy_commit: "n.v.t. (klantkopie-start)" # nog geen preview-deploy in de klantkopie — preview_url is een DNS-neutrale placeholder
+    deploy_commit: "n.v.t. (nog niet gedeployd)" # staging-URL vastgelegd; deploy_commit volgt in de statuscommit na de staging-deploy
     test_status: "pass 2026-11-28 — node --test, 71 tests (Ronde 15, PR vibe/ronde-15-middel-fixes; daarvoor 39 tests, Ronde 14, PR vibe/ronde-14-hoog-fixes; daarvoor 29 tests, Ronde 13, PR vibe/ronde-13-hoog-fixes; daarvoor 19 tests, Ronde 5, commit 91eb1cc)"  # staging-preview n.v.t. in de template
   b:
     status: standby
@@ -47,7 +47,7 @@ De YAML-frontmatter bovenaan is de **machine-leesbare bron** van de status; de t
 | Laag | Stack | Status | URL / Locatie |
 | :--- | :--- | :--- | :--- |
 | **Basis 0** | Figma + Tokens + Content | `BRON` | `/basis-0/` (intern) |
-| **Variant A** | Edge / Node-renderer (statisch, geen dependencies) | `STANDBY` | `https://a.oicoi.example` (staging/preview-placeholder) |
+| **Variant A** | Edge / Node-renderer (statisch, geen dependencies) | `STANDBY` | `https://oicoi-4layers.pages.dev` (staging/preview, noindex) |
 | **Variant B** | WordPress + CrocoBuilder | `STANDBY` | `https://staging.oicoi.example` (staging-placeholder — het hoofddomein is bestemming, geen actieve status) |
 | **Variant C** | Next.js / Sanity | `STANDBY` | `https://c.oicoi.example` (staging/preview-placeholder) |
 

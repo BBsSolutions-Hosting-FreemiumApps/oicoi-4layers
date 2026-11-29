@@ -175,6 +175,7 @@ if (isMain) {
   const ALLOWED_HOSTS = new Set([
     'json-schema.org', 'devin.ai', 'www.w3.org', 'w3.org', 'ietf.org', 'rfc-editor.org',
     'github.com',  // infrastructuur-host (klikbare GitHub-verwijzingen in docs/; geen klantdomein)
+  'oicoi-4layers.pages.dev',  // staging-host (Cloudflare Pages) voor variant A — noindex via meta én _headers, geen klantdomein (Fase 4-route)
     'localhost',   // lokale preview-server (serve.mjs)
   ]);
   // CHANGELOG-vrijstelling BEWUST BEPERKT (gedocumenteerd): het log documenteert historisch

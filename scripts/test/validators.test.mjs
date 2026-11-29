@@ -300,7 +300,7 @@ test('e2e validate-governance: standby preview_url exact = hoofddomein → exit 
 
 test('e2e validate-governance: STANDBY-rij in de tabel met hoofddomein als URL → exit 1', () => {
   const dir = makeFixture((d) => {
-    write(d, 'STATUS.md', read(d, 'STATUS.md').replace('`https://a.oicoi.example` (staging/preview-placeholder)', '`https://www.oicoi.example` (staging/preview-placeholder)'));
+    write(d, 'STATUS.md', read(d, 'STATUS.md').replace('`https://oicoi-4layers.pages.dev` (staging/preview, noindex)', '`https://www.oicoi.example` (staging/preview-placeholder)'));
   });
   try {
     const r = runScript(dir, 'validate-governance.mjs');

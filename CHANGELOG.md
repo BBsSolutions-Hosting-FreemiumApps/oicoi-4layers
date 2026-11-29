@@ -39,3 +39,20 @@ Alle structurele, visuele en tekstuele wijzigingen worden eerst in `basis-0/` do
 - [x] Variant A (Edge / Node-renderer) — bronwijziging; theme.css blijft op de gedeelde tokens draaien (geen codewijziging nodig)
 - [ ] Variant B (WordPress/CrocoBuilder) — n.v.t. in deze fase; conversie via de Novamira-workflow volgt pas bij een staging-opdracht
 - [ ] Variant C (Next.js / App) — n.v.t. (STANDBY)
+
+## [2026-11-29] - Fase 4-route vastgelegd: staging via Cloudflare Pages
+### auteur
+- Vibe (regisseur-agent), in opdracht van Ben TurnOK (projecteigenaar).
+### reden
+- Fase 4 van de klantkopie: staging-omgeving voor Variant A vastleggen. Route (net als bij de proef-klantkopie): Cloudflare Pages, productie-tak main, staging op het Pages-subdomein, noindex via meta én _headers; de renderer maakt root-absolute links, dus hosten op domein-root (Pages-subdomein is geschikt, een subpad niet).
+### Gewijzigd
+- `STATUS.md`: frontmatter `variants.a.preview_url` en de tabel-URL van Variant A zijn nu de echte staging-URL (zie STATUS.md); geen DNS-neutrale placeholder meer voor variant A. B en C blijven DNS-neutraal.
+- `docs/index.html` en `variant-a-edge/README.md`: staging-URL synchroon doorgevoerd.
+- `scripts/validate-governance.mjs`: allowlist-uitzondering voor de staging-host met commentaar (noindex, geen klantdomein).
+- `scripts/test/validators.test.mjs`: e2e-naalden synchroon met de nieuwe preview-URL.
+### Governance-check
+- Geen live-wissel: `live_variant: none` ongewijzigd; geen DNS-mutatie op het klantdomein (het Pages-subdomein is Cloudflare-infrastructuur). Staging-URL's blijven noindex volgens het renderer-contract (build zonder --production zet meta-robots én _headers).
+### Sync-status naar varianten
+- [x] Variant A (Edge / Node-renderer) — documentatie-sync in deze PR (geen codewijziging)
+- [ ] Variant B (WordPress/CrocoBuilder) — n.v.t. in deze fase
+- [ ] Variant C (Next.js / App) — n.v.t. (STANDBY)
