@@ -1,3 +1,6 @@
+![Preview](preview.png)
+
+
 # oicoi-4layers
 
 Klantkopie van de agency starter-template voor OiCoi, met Basis 0 (tokens & content) + 3 varianten (Edge/Node-renderer, WordPress/CrocoBuilder, Next.js/App) — altijd maximaal 1 variant live.
